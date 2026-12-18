@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Fieldnotes · A guide to English records</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf6eb;color:#183f37;font:18px/1.55 Georgia,serif}
+main,header,footer{width:min(1120px,90%);margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #bac0ac}
+strong{font-size:23px}a{color:inherit;text-underline-offset:4px}
+small,summary,label,button,footer,header a{font: bold 12px/1.5 system-ui;letter-spacing:.12em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:5vw 0}
+h1,h2{font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:20px 0}
+h1{font-size:clamp(48px,6vw,82px)}h2{font-size:38px}em,small{color:#944329}
+svg{width:100%;display:block}p{max-width:60ch}
+#guide{background:#163e36;color:#fff8e7;padding:clamp(22px,4vw,54px);display:grid;grid-template-columns:2fr 3fr;gap:6%}
+input{width:100%;accent-color:#f5bd76}output{display:block;font-size:60px;line-height:1.3}
+button{cursor:pointer;background:transparent;color:inherit;border:1px solid #96a99d;padding:7px;margin:5px 3px 0 0;letter-spacing:.04em}
+button:hover,button[aria-pressed=true]{background:#f5bd76;color:#163e36}
+#guide h2{margin-top:0}#guide a{color:#ffcf8c}details{padding:24px 0;border-bottom:1px solid #bac0ac}summary{cursor:pointer}footer{border:0;font-size:10px}
+@media(max-width:740px){.hero,#guide{grid-template-columns:1fr;gap:26px}.hero{padding:36px 0}strong{font-size:18px}header a{font-size:10px}svg{max-width:450px;margin:auto}}
+</style>
+<header><strong>✳ &nbsp;Family Fieldnotes</strong><a href="#about">About the archive</a></header>
+<main>
+<section class="hero"><div><small>Field guide &nbsp; / &nbsp; England</small>
+<h1>Where a life<br>leaves <em>a trace.</em></h1>
+<p>A name on a census page. An address in a register. A journey between two towns. Explore the records that help piece together a family’s history.</p>
+<a href="#guide">Explore by year ↓</a></div>
+<svg viewBox="0 0 560 375" role="img" aria-label="An imagined English landscape with a steam train crossing a stone viaduct above a river">
+<defs>
+<clipPath id="frame"><path d="M0 375V191C0 -60 560 -60 560 191V375Z"/></clipPath>
+<pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#183f37" opacity=".16"/></pattern>
+<g id="tree"><path d="M0 0v-70" stroke="#153c34" stroke-width="5"/><path d="M0 -115Q-48 -8 0 -16Q44 -8 0 -115" fill="#194e42"/></g>
+<path id="arch" d="M0 0h84v148H74V61a32 32 0 0 0-64 0v87H0Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="#efdcb6" d="M0 0H560V375H0Z"/><circle cx="351" cy="105" r="55" fill="#d87647"/>
+<path fill="#a6b598" d="M0 126Q100 79 260 150T560 102V375H0"/>
+<path fill="#638776" d="M0 140Q126 221 310 149T560 146V375H0"/>
+<path fill="#c5be7d" d="M0 301Q210 204 560 211V375H0"/>
+<path fill="#f8e6bf" d="M256 246Q392 266 288 296T413 375H239Q132 333 258 296T256 246"/>
+<g fill="#754839" transform="translate(-14 173)"><use href="#arch"/><use href="#arch" x="84"/><use href="#arch" x="168"/><use href="#arch" x="252"/><use href="#arch" x="336"/><use href="#arch" x="420"/><use href="#arch" x="504"/></g>
+<path stroke="#183f37" stroke-width="7" d="M0 173H560"/>
+<path fill="#183f37" d="M106 165v-20h72v20zm78 0v-20h72v20zm79 0v-20h42v20zm49 0v-32h25v10h25v-14h10v26h7v10z"/>
+<path stroke="#f7e4bd" stroke-width="7" stroke-dasharray="7 5" d="M111 153H252M268 153h33M318 141h14"/>
+<path fill="#fff7de" d="M368 126Q346 93 298 113Q272 138 231 108Q190 133 130 91Q185 116 207 85Q244 53 278 88Q341 65 368 126"/>
+<path fill="#336653" d="M0 218Q84 211 212 375H0M560 223Q418 252 355 375H560"/>
+<use href="#tree" transform="translate(490 305) scale(1.55)"/><use href="#tree" x="444" y="310"/><use href="#tree" x="85" y="265"/><use href="#tree" transform="translate(31 286) scale(1.6)"/>
+<path fill="#153c34" d="M0 270Q109 287 196 375H0M560 256Q444 311 409 375H560"/>
+<path fill="url(#lines)" d="M0 0H560V375H0Z"/>
+</g></svg></section>
+<section id="guide"><div><label for="year">Choose a year</label><output id="value" for="year">1911</output>
+<input type="range" id="year" min="1800" max="1950" value="1911">
+<div id="dates"></div></div>
+<div aria-live="polite"><h2 id="title">The 1911 census</h2><p id="text">Look for the household schedule. It may preserve a relative’s own handwriting and signature.</p><a id="source" href="https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/">Read the census guide ↗</a></div></section>
+<details id="about"><summary>About the archive</summary><p>Family Fieldnotes follows family histories through records and places. This first edition is a guide to research in England. Family stories will appear here only after a privacy and evidence review. The landscape above is an illustration.</p></details>
+<details><summary>How to check a match</summary><p>Compare the occupation, neighbours and witnesses with another record. Two indexes copied from the same register count as one source. Keep a note of conflicting details and look for a second person with the same name.</p></details>
+</main><footer>Family Fieldnotes <a href="#guide">Back to guide ↑</a></footer>
+<script>
+const byId=id=>document.getElementById(id), slider=byId('year');
+const census=byId('source').href, civil='https://www.gov.uk/research-family-history';
+const original=byId('text').textContent;
+function show(){
+ const y=Number(slider.value);
+ let heading='Civil registration', note='Look for a birth, marriage or death in the quarterly indexes. Check the next quarter too, especially for births near the end of March, June, September or December.',url=civil,label='Explore civil records';
+ if(y<1837){heading='Parish registers';note='Start with the parish where the family lived. Look for baptisms, marriages and burials. A baptism could take place years after birth. Check neighbouring parishes and nonconformist registers too.';url='https://www.freereg.org.uk/';label='Search FreeREG'}
+ else if(y===1837)note='Civil registration began on 1 July in England and Wales. For earlier events search parish registers. For later events try both sources.';
+ else if(y<=1921 && y%10===1){heading='The '+y+' census';note=y===1911?original:y===1841?'Ages from 15 upwards were often rounded down to a multiple of five. Use a birth range when comparing households.':y===1921?'Look for ages in years and months, employer names and workplaces. Compare the home address with a contemporary map.':'Compare each person’s relationship to the head of household, occupation and birthplace with the neighbouring census years.';url=census;label='Read the census guide'}
+ else if(y===1931||y===1941){heading=y===1931?'A lost census':'A wartime gap';note=(y===1931?'The 1931 census for England and Wales was destroyed by fire.':'No census was taken in 1941.')+' Try electoral registers, local directories and the 1939 Register.';url=census;label='Read the census guide'}
+ else if(y===1939){heading='The 1939 Register';note='Check the reported date of birth, occupation and address. Some entries remain closed. The register does not state family relationships.';url='https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/';label='Read the register guide'}
+ byId('value').value=y;byId('title').textContent=heading;byId('text').textContent=note;byId('source').href=url;byId('source').textContent=label+' ↗';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.textContent===y)));
+}
+for(const y of [1800,1837,1841,1911,1921,1931,1939,1941]){const b=document.createElement('button');b.textContent=y;b.onclick=()=>{slider.value=y;show()};byId('dates').append(b)}
+slider.oninput=show;show()
+</script></html>
